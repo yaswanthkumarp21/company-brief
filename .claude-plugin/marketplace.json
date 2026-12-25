@@ -1,0 +1,14 @@
+{
+  "name": "company-brief",
+  "owner": {
+    "name": "yaswanthkumarp21"
+  },
+  "description": "Claude skill that makes a one-page company brief for MBA interviews",
+  "plugins": [
+    {
+      "name": "company-brief",
+      "source": "./",
+      "description": "Claude skill that makes a one-page company brief for MBA interviews"
+    }
+  ]
+}

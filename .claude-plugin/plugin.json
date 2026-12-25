@@ -1,0 +1,10 @@
+{
+  "name": "company-brief",
+  "version": "1.0.0",
+  "description": "Claude skill that makes a one-page company brief for MBA interviews",
+  "author": {
+    "name": "yaswanthkumarp21"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/yaswanthkumarp21/company-brief"
+}
